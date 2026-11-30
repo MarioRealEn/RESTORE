@@ -1,0 +1,16 @@
+# Git and local Python state
+.git/
+.venv/
+venv/
+__pycache__/
+
+# Documents remain in Git, not DVC
+docs/
+
+# Local tooling and generated research outputs
+mlruns/
+mlartifacts/
+mlflow.db
+outputs/
+checkpoints/
+artifacts/

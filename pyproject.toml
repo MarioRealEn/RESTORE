@@ -1,0 +1,29 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "restore"
+version = "0.1.0"
+description = "RESilient Topology Optimization for REcovery of Networks"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "dvc",
+    "ipykernel",
+    "jupyterlab",
+    "matplotlib",
+    "mcp[cli]>=1.25,<2",
+    "mlflow",
+    "networkx",
+    "numpy",
+    "pandas",
+    "pyyaml",
+    "pyzotero[mcp]>=1.14.0",
+]
+
+[dependency-groups]
+dev = [
+    "pytest",
+    "ruff",
+]
